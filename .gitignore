@@ -1,0 +1,9 @@
+# Node / API
+api/node_modules/
+api/dist/
+api/.env
+api/*.log
+
+# OS
+.DS_Store
+Thumbs.db
